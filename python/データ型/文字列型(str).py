@@ -43,4 +43,5 @@ last_name = "山田"
 first_name = "太郎"
 sister_name = "花子"
 
+
 print(f"私の名前は{last_name}{first_name}です。妹の名前は{last_name}{sister_name}です。")
