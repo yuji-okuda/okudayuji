@@ -20,3 +20,4 @@ SET 受付日 =
         WHEN 年度 >= '2016' THEN 年度 || '1031'
     END
 WHERE 受付日 IS NULL;
+
