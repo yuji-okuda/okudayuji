@@ -24,8 +24,6 @@
   }
 
 
-
-
 ## sumメソッド（int型の引数3つ）
 
   static double sum( int num1, int num2, int num3){
